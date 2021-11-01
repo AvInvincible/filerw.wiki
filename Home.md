@@ -1,5 +1,5 @@
 # FileRW
-Project that help reading files placed within a project with writing any extensive code. 
+The project help in reading files placed within a project directories without writing any extensive code. 
 It simplify the process of reading the writing files.
 
 ## Repository 
